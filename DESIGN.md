@@ -1,0 +1,2 @@
+# Editorial engineering portfolio
+Mode: Experience. Warm paper (#f4f2eb), ink (#21231f), cobalt (#2949a0), muted text (#555950). Newsreader editorial headlines with Georgia fallback; DM Sans body with Arial fallback. Flat ruled project index, featured Orbyte entry, no repeated card shells. First viewport: name, professional focus and current leadership. Responsive single-column layout on phones. Signature interaction: project category filtering with live result count. Reduced motion and keyboard focus supported.
